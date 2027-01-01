@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-31T14:27:08.534003+00:00",
+  "generatedAt": "2027-01-01T14:53:58.460598+00:00",
   "timezone": "Europe/London",
   "collections": [
-    {
-      "day": "Thursday",
-      "date": "31/12/2026",
-      "services": [
-        "Refuse",
-        "Food waste",
-        "Garden waste (*)",
-        "Clothes, textiles and small electricals"
-      ]
-    },
     {
       "day": "Thursday",
       "date": "07/01/2027",
@@ -28,6 +18,15 @@
         "Refuse",
         "Food waste",
         "Garden waste (*)",
+        "Clothes, textiles and small electricals"
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "date": "20/01/2027",
+      "services": [
+        "Recycling",
+        "Food waste",
         "Clothes, textiles and small electricals"
       ]
     }
